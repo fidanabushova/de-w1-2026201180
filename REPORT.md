@@ -1,4 +1,4 @@
-# Həftə 1 — Hesabat · Fidan Abuşova · ID M2026201180
+# Həftə 1 — Hesabat · Fidan Abuşova · ID 2026201180
 
 **Data:** `sales_2026201180.csv` (generator `python gen_w1.py 2026201180` ilə; səbəb: DECISIONS.md, Q1).
 1 144 420 data sətri (başlıqla 1 144 421), **47.49 MB**. Kateqoriyalar: aptek, avto, elektronika, kitab, kosmetika, mebel; 4 mağaza.

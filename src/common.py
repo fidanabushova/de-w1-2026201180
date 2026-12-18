@@ -5,7 +5,7 @@ YALNIZ BU SƏTRİ YOXLAYIN: STUDENT_ID sizin tələbə ID-niz olmalıdır.
 import re
 from pathlib import Path
 
-STUDENT_ID = "M2026201180"
+STUDENT_ID = "2026201180"
 
 # gen_w1.py ID-ni int() ilə oxuyur, "M" hərfi qəbul olunmur -> yalnız rəqəmlər
 SEED_ID = int(re.sub(r"\D", "", STUDENT_ID))

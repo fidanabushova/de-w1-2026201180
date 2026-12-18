@@ -10,8 +10,8 @@ Bütün iş təxminən 40–60 dəqiqə çəkir.
 
 1. **Python 3.12** quraşdırın: https://www.python.org/downloads/ — quraşdırmada **"Add python.exe to PATH"** qutusunu mütləq işarələyin.
 2. **Git** quraşdırın: https://git-scm.com/download/win (bütün seçimləri olduğu kimi saxlayın).
-3. Bu qovluğu Masaüstünə köçürün və adını dəyişin: **`de-w1-M2026201180`**.
-4. **ID-ni yoxlayın:** `src\common.py` faylını Notepad ilə açın. Birinci sətirlərdə `STUDENT_ID = "M2026201180"` yazılıb. ID-niz fərqlidirsə, burada düzəldin. Bütün skriptlər ID-ni yalnız buradan götürür.
+3. Bu qovluğu Masaüstünə köçürün və adını dəyişin: **`de-w1-2026201180`**.
+4. **ID-ni yoxlayın:** `src\common.py` faylını Notepad ilə açın. Birinci sətirlərdə `STUDENT_ID = "2026201180"` yazılıb. ID-niz fərqlidirsə, burada düzəldin. Bütün skriptlər ID-ni yalnız buradan götürür.
 5. Qovluğu açın, ünvan sətrinə `powershell` yazıb Enter basın. PowerShell bu qovluqda açılacaq.
 
 Əmrlərin hamısını bu PowerShell pəncərəsində işlədin.
@@ -137,10 +137,10 @@ git commit -m "Ekran görüntüsü: git log"
 
 ## Addım 7 — GitHub
 
-1. https://github.com/new səhifəsində **`de-w1-M2026201180`** adlı **Public** repozitoriya yaradın (README əlavə etməyin).
-2. PowerShell-də (`<istifadəçi-adınız>` yerinə GitHub adınızı yazın):
+1. https://github.com/new səhifəsində **`de-w1-2026201180`** adlı **Public** repozitoriya yaradın (README əlavə etməyin).
+2. PowerShell-də (`fidanabushova` yerinə GitHub adınızı yazın):
 ```powershell
-git remote add origin https://github.com/<istifadəçi-adınız>/de-w1-M2026201180.git
+git remote add origin https://github.com/fidanabushova/de-w1-2026201180.git
 git push -u origin main
 ```
 3. Brauzerdə GitHub girişi açılsa, daxil olun.
@@ -154,7 +154,7 @@ Bütün ekranlar `screenshots` qovluğunda olandan və GitHub-a push edəndən s
 ```powershell
 python src\make_word.py
 ```
-Qovluqda **`Hefte1_M2026201180.docx`** yaranır (təxminən 7 səhifə). İçində:
+Qovluqda **`Hefte1_2026201180.docx`** yaranır (təxminən 7 səhifə). İçində:
 - adınız, ID-niz, qrupunuz, GitHub linkiniz (repozitoriyadan avtomatik götürülür) və tarix;
 - 7 bölmə, hər birində qısa izah, cədvəl və sizin ekran görüntünüz;
 - hesabat (a, b, c) və qərarların qısa xülasəsi.

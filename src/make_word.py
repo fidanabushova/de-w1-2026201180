@@ -319,7 +319,7 @@ def main():
     D.shot("07_git.png", "git log və gizlədilən fayllar")
 
     D.h1("Qərarlar (DECISIONS.md, qısa)")
-    D.bullet(("b", "Q1: "), f"generator ID-nin rəqəm hissəsi ilə ({SEED_ID}) işə salındı, çünki \"{STUDENT_ID}\" int() ilə ValueError verir.")
+    D.bullet(("b", "Q1: "), f"generator ID-nin rəqəm hissəsi ilə ({SEED_ID}) işə salındı, çünki M prefiksi ilə yazılmış ID int() ilə ValueError verir.")
     D.bullet(("b", "Q2: "), f"vergüllü amount düzəldildi, sətirlər atılmadı. Atılsaydı, {az(r['fixed_sum'])} itərdi.")
     D.bullet(("b", "Q3: "), f"{best['format']} seçildi ({best['size_mb']:.1f} MB); {other['format']} "
              f"({other['size_mb']:.1f} MB) və JSONL ({jsonl['size_mb']:.1f} MB) rədd edildi.")

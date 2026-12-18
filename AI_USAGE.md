@@ -13,3 +13,7 @@
 - Nəticələri, hesabatı və kodu yoxladım və müdafiəyə hazırlaşdım.
 
 **Müdafiədə izah etməli olduğum yerlər:** `read_rows()` generator funksiyası, `parse_amount()`, `csv.reader`-in dırnaqları necə emal etdiyi, pandas chunk-larının necə toplandığı və float fərqinin səbəbi.
+
+
+## GitHub-a köçürmə
+18.12.2026: ChatGPT təqdim edilmiş ZIP paketindəki Git mərhələlərini Fidanın GitHub repository-sinə köçürdü; hesabat və kodda ID rəqəm formasında göstərildi. İlkin ölçmələr, mövcud ekran görüntüləri və nəticələr paketdən götürülüb; ChatGPT bu ölçmələri yenidən icra etməyib. GitHub-da commit-lər köçürmə vaxtı yaradılıb, əvvəlki commit SHA-ları orijinal paketə aiddir.
