@@ -1,0 +1,13 @@
+# Data faylları repoya yüklənmir
+*.csv
+*.jsonl
+*.parquet
+data/
+results/*.csv
+
+# Mühit
+.venv/
+__pycache__/
+*.pyc
+*.prof
+*.docx
